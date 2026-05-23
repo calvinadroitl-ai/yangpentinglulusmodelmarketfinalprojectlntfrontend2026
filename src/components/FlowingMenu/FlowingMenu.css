@@ -1,0 +1,47 @@
+.flowing-menu {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+}
+
+.flowing-item {
+
+  padding: 18px 28px;
+
+  border-radius: 18px;
+
+  background:
+    rgba(255,255,255,0.5);
+
+  border:
+    1px solid rgba(196,164,132,0.4);
+
+  box-shadow:
+    0 6px 16px rgba(111,78,55,0.1);
+
+  font-weight: 600;
+
+  transition: 0.3s;
+
+  cursor: pointer;
+}
+
+.flowing-item:hover {
+
+  transform:
+    translateY(-6px);
+
+  background:
+    linear-gradient(
+      145deg,
+      #6f4e37,
+      #8b5e3c
+    );
+
+  color: white;
+}

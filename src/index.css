@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+
+  background: #f5efe8;
+
+  color: #2b1d14;
+
+  overflow-x: hidden;
+
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+/* LIGHT MODE */
+
+body {
+  background: #f5efe8;
+
+  color: #2b1d14;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+/* DARK MODE */
+
+body.dark-mode {
+  background: #0f0f12;
+
+  color: #f3f3f3;
+}
+
+/* NAVBAR */
+
+body.dark-mode .navbar {
+  background: rgba(15, 15, 18, 0.75);
+
+  border-color: rgba(255, 255, 255, 0.06);
+
+  backdrop-filter: blur(20px);
+}
+
+/* HOME */
+
+body.dark-mode .home {
+  background: #0f0f12;
+}
+
+body.dark-mode .hero-title,
+body.dark-mode .showcase-title,
+body.dark-mode .flowing-title {
+  color: white;
+}
+
+body.dark-mode .hero-description,
+body.dark-mode .showcase-subtitle,
+body.dark-mode .model-origin {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+/* MODEL CARD */
+
+body.dark-mode .model-card {
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(255, 255, 255, 0.06);
+
+  box-shadow: none;
+}
+
+body.dark-mode .model-content h3 {
+  color: white;
+}
+
+body.dark-mode .model-description {
+  color: rgba(255, 255, 255, 0.68);
+}
+
+body.dark-mode .model-tag {
+  background: rgba(255, 255, 255, 0.08);
+
+  color: #f0d0b1;
+}
+
+/* BUTTON */
+
+body.dark-mode .save-btn {
+  background: rgba(255, 255, 255, 0.08);
+
+  color: white;
+}
+
+body.dark-mode .save-btn.saved {
+  background: #c58b5d;
+
+  color: white;
+}
+
+/* PROFILE */
+
+body.dark-mode .profile-card {
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(255, 255, 255, 0.06);
+
+  box-shadow: none;
+}
+
+body.dark-mode .profile-info h1,
+body.dark-mode .menu-left h3 {
+  color: white;
+}
+
+body.dark-mode .profile-info p,
+body.dark-mode .menu-left p {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+body.dark-mode .menu-item {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+body.dark-mode .dropdown-content {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+/* CONTRACTS */
+
+body.dark-mode .contracts-page {
+  background: #0f0f12;
+}
+
+body.dark-mode .contracts-title {
+  color: white;
+}
+
+body.dark-mode .contracts-description,
+body.dark-mode .contracts-subtitle {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+body.dark-mode .contract-card,
+body.dark-mode .stat-card {
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(255, 255, 255, 0.06);
+
+  box-shadow: none;
+}
+
+body.dark-mode .contract-card h3,
+body.dark-mode .stat-card h2 {
+  color: white;
+}
+
+body.dark-mode .contract-card p,
+body.dark-mode .contract-info span,
+body.dark-mode .stat-card p {
+  color: rgba(255, 255, 255, 0.65);
+}
